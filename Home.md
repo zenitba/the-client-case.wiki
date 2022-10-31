@@ -28,5 +28,6 @@ ik probeerde de website na te bouwen maar lukte niet in de eerste instantie dus 
 De site staat online op Github en kan worden bekeken.
 ### Testen
 De website werkt. Ik heb meerdere klasgenoten gevraagd of mijn site probleemloos bekeken kon worden en dat was in alle gevallen zo en is responive.
+
 <img width="286" alt="Schermafbeelding 2022-10-31 om 13 24 58" src="https://user-images.githubusercontent.com/112856019/199008212-67049041-796f-4584-971c-a9fa9637b37c.png">
 <img width="795" alt="Schermafbeelding 2022-10-31 om 13 30 07" src="https://user-images.githubusercontent.com/112856019/199008240-969226cb-1793-470b-90c7-c892242f3ab7.png">
